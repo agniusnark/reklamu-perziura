@@ -1,0 +1,10 @@
+# „Google Ads“ paieška: paieškos terminai ir raktiniai žodžiai
+
+Reikia ataskaitos `Search terms` (stulpeliai: `duomenys.md`). Terminus be rezultato randa `python3 scripts/sumos.py --be-rezultato <failas>`.
+
+- **Paieškos terminai be rezultato tampa siūlomu neigiamų raktinių žodžių sąrašu.** Imk terminus, kuriems išleista pinigų, bet kurie per laikotarpį neatnešė nė vienos konversijos. Kiekvienai eilutei: paieškos terminas, siūlomas neigiamas raktinis žodis, jo atitikties tipas (platus, frazės ar tikslus), kur jį dėti (skelbimų grupė, kampanija ar visa paskyra), išlaidos ir paspaudimai su šaltiniu ir priežastis. Terminą, kuris aiškiai ne apie tai, ką verslas parduoda, siūlyk iš karto. Terminą, kuris susijęs su verslu, bet kuriam dar išleista mažiau už tikslinę kainą už rezultatą, pažymėk „stebėti“, ne „neigiamas“.
+- **Lietuvių kalbos linksniai.** Google rašo, kad neigiami raktiniai žodžiai neapima artimų variantų, o sinonimus, vienaskaitą ir daugiskaitą reikia pridėti atskirai. Todėl prie kiekvieno neigiamo raktinio žodžio surašyk ataskaitoje matytas jo formas ir pasiūlyk dažniausius linksnius. Kurias pridėti, sprendžia savininkas.
+- **Patikrink, ar neigiamas raktinis žodis neužblokuos to, kas veikia:** palygink sąrašą su terminais, kurie atnešė konversijų, ir su savininko raktiniais žodžiais. Sutapimą pažymėk ir to žodžio nesiūlyk.
+- **Sąrašą savininkas įveda pats** „Google Ads“ lange. Tu duodi jį tekstu, po vieną eilutę, kad būtų lengva nukopijuoti.
+- **Raktinių žodžių susidūrimas tik su kontekstu.** Kai tą patį paieškos terminą gauna keli raktiniai žodžiai ar kelios skelbimų grupės, radinį rašyk tik su abiejų raktinių žodžių atitikties tipu, skelbimų grupe ir kampanija ir tuo, kuri grupė gavo parodymus ir išlaidas. Tas pats žodis skirtingose grupėse su skirtingu atitikties tipu gali būti padarytas tyčia, todėl be atitikties tipo ir skelbimų grupės toks radinys yra `nežinoma`, ne `problema`.
+- **Prekės ženklo paieška atskirai.** Terminai su verslo vardu eina į atskirą eilutę ir atskirą kainą (`irodymai.md`, 3 skyrius).
